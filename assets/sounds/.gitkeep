@@ -1,0 +1,9 @@
+# Placeholder for audio assets
+# Add the following sound files:
+# - ringtone.mp3 (incoming call ringtone)
+# - ringback.mp3 (outgoing call ringback tone)
+# - dtmf_0.mp3 through dtmf_9.mp3 (DTMF tones)
+# - dtmf_star.mp3, dtmf_pound.mp3
+# - call_ended.mp3 (call end sound)
+# - message_received.mp3 (SMS notification)
+# - voicemail_received.mp3 (voicemail notification)

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>GoSip</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>gosip_client</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+
+    <!-- Background modes for VoIP and audio -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>audio</string>
+        <string>voip</string>
+        <string>fetch</string>
+        <string>remote-notification</string>
+        <string>processing</string>
+    </array>
+
+    <!-- Microphone permission -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>GoSip requires access to your microphone for voice calls.</string>
+
+    <!-- Camera permission (for future video calls) -->
+    <key>NSCameraUsageDescription</key>
+    <string>GoSip requires access to your camera for video calls.</string>
+
+    <!-- Contacts permission -->
+    <key>NSContactsUsageDescription</key>
+    <string>GoSip can access your contacts to make calling easier.</string>
+
+    <!-- Photo library permission (for MMS) -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>GoSip requires access to your photos to send picture messages.</string>
+
+    <!-- Bluetooth permission (for headsets) -->
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>GoSip uses Bluetooth to connect to headsets and hands-free devices.</string>
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>GoSip uses Bluetooth to connect to headsets and hands-free devices.</string>
+
+    <!-- Face ID permission (for biometric auth) -->
+    <key>NSFaceIDUsageDescription</key>
+    <string>Use Face ID to unlock GoSip and protect your communications.</string>
+
+    <!-- Local network permission (for SIP) -->
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>GoSip uses local network access for SIP communications.</string>
+
+    <!-- App Transport Security -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <!-- Allow arbitrary loads for development -->
+        <!-- Remove this for production and configure specific domains -->
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+
+    <!-- URL schemes -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <!-- Handle tel: URLs -->
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>Phone</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>tel</string>
+            </array>
+        </dict>
+        <!-- Handle sip: URLs -->
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>SIP</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>sip</string>
+                <string>sips</string>
+            </array>
+        </dict>
+        <!-- Handle gosip: deep links -->
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>GoSip Deep Link</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>gosip</string>
+            </array>
+        </dict>
+    </array>
+
+    <!-- Supported interface orientations -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+
+    <!-- Status bar style -->
+    <key>UIStatusBarHidden</key>
+    <false/>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+
+    <!-- Launch storyboard -->
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+
+    <!-- Required device capabilities -->
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+        <string>armv7</string>
+        <string>microphone</string>
+    </array>
+
+    <!-- Firebase configuration -->
+    <key>FirebaseAppDelegateProxyEnabled</key>
+    <false/>
+
+    <!-- Encryption export compliance -->
+    <key>ITSAppUsesNonExemptEncryption</key>
+    <false/>
+</dict>
+</plist>
